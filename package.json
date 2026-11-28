@@ -1,0 +1,15 @@
+{
+  "name": "guardrail-finance",
+  "version": "1.0.0",
+  "description": "A payments AI agent made trustworthy with AgntID runtime enforcement",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "demo": "node demo.js"
+  },
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
